@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<package xmlns="http://openebook.org/namespaces/oeb-package/1.0/" unique-identifier="uid" version="1.0">
+  <metadata>
+    <dc-metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oebpackage="http://openebook.org/namespaces/oeb-package/1.0/">
+      <dc:Title>Nỗi Oan Thì, Là, Mà - Chương 5</dc:Title>
+      <dc:Creator>Nguyễn Đức Dân</dc:Creator>
+      <dc:Date>2019</dc:Date>
+      <dc:Description>Bài lủng củng, câu văn lắm thì, là, mà quá. Phê thế đúng, nhưng thật ra cũng chỉ đúng một phần, bởi rất nhiều trường hợp không thể thay thì, là, mà bằng một từ nào khác được mà không làm câu văn mất đi vẻ sinh động, hoặc làm giảm hẳn nghĩa đi. Vậy cần minh oan cho chúng (trích lời giới thiệu của tác giả). Liệu tác giả có minh oan được. Câu trả lời là còn hơn thế, tác giả kiến giải thêm nhiều điều về Tiếng Việt. Có thể tìm đọc thêm: Đi tìm bản sắc Tiếng Việt (Trịnh Sâm), Một sợi rơm vàng (Đào Thản).</dc:Description>
+      <dc:Language>vi</dc:Language>
+      <dc:Subject>Văn hoá - khảo cứu - ngôn ngữ</dc:Subject>
+      <dc:Publisher>NXB Trẻ</dc:Publisher>
+      <dc:Source>978-604-1-20913-8</dc:Source>
+      <dc:Identifier id="uid">978-604-1-20913-8</dc:Identifier>
+    </dc-metadata>
+    <x-metadata>
+      <meta name="thumb" content="https://cdn1.fahasa.com/media/catalog/product/i/m/image_180593.jpg"/>
+    </x-metadata>
+  </metadata>
+  <manifest>
+    <item id="text" href="05.xml" media-type="application/x-dtbook+xml"/>
+    <item id="smil" href="05.smil" media-type="application/smil"/>
+    <item id="audio" href="05.wav" media-type="audio/mpeg"/>
+  </manifest>
+  <spine>
+    <itemref idref="smil"/>
+  </spine>
+</package>

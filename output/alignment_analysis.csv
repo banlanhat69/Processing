@@ -1,0 +1,2 @@
+file,begin,end,speaker,overall_log_likelihood,speech_log_likelihood,phone_duration_deviation,snr
+11,0.0,1768.0579583333333,audio_text_11,-53.615120527583905,-56.40390967773402,5.691824873778584,13.274789118545563

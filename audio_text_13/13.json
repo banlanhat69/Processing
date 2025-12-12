@@ -1,0 +1,652 @@
+[
+  {
+    "sentence": "CÓ NHỮNG TỪ DÙNG SAI ĐƯỢC CHẤP NHẬN?",
+    "start_time": 2.19,
+    "end_time": 4.91
+  },
+  {
+    "sentence": "Tốt nhất là đừng viết những câu sai.",
+    "start_time": 10.42,
+    "end_time": 12.45
+  },
+  {
+    "sentence": "Đã viết sai là không tốt rồi.",
+    "start_time": 13.07,
+    "end_time": 14.93
+  },
+  {
+    "sentence": "Tuy nhiên có những hiện tượng dùng sai từ ngữ nhưng lại rất khó tránh bởi nó chịu tác động của những qui luật khách quan.",
+    "start_time": 15.83,
+    "end_time": 22.77
+  },
+  {
+    "sentence": "Phải chăng vì thế có những lối dùng sai từ ngữ dường như là tất yếu, xảy ra ở nhiều nơi và trong nhiều tầng lớp xã hội khác nhau, kể cả những người dùng ngòi bút làm công cụ nghề nghiệp?",
+    "start_time": 23.77,
+    "end_time": 34.450001
+  },
+  {
+    "sentence": "Và phải chăng cũng vì thế mà xã hội không chú ý đến những lỗi này và lâu dần nó trở thành chuẩn mực?",
+    "start_time": 35.91,
+    "end_time": 41.91
+  },
+  {
+    "sentence": "Nguyên nhân bao trùm cho mọi lỗi về từ ngữ loại này là người dùng không hiểu đầy đủ hoặc hiểu lầm ý nghĩa của những từ ngữ đó, đặc biệt là không hiểu về từ nguyên của chúng.",
+    "start_time": 43.23,
+    "end_time": 53.939999
+  },
+  {
+    "sentence": "Tuy nhiên còn có những nguyên nhân khác. Trong bài này, tôi thử tìm nguyên nhân đó cho ba hiện tượng thuộc loại này.",
+    "start_time": 55.560001,
+    "end_time": 63.630001
+  },
+  {
+    "sentence": "Hỗ trợ người nghèo: Tình người trong lối dùng sai?",
+    "start_time": 68.360001,
+    "end_time": 71.910004
+  },
+  {
+    "sentence": "Trên sách báo, đã có nhiều người, trong đó có chúng tôi, đề cập tới hiện tượng dùng sai từ hỗ: rợ.",
+    "start_time": 73.690002,
+    "end_time": 80.43
+  },
+  {
+    "sentence": "Đây là một từ gốc Hán. trợ là giúp, còn hỗ là lẫn nhau.",
+    "start_time": 81.339996,
+    "end_time": 86.660004
+  },
+  {
+    "sentence": "Vậy thì đây là một sự giúp đỡ hai chiều, giúp đỡ qua lại.",
+    "start_time": 87.470001,
+    "end_time": 90.980003
+  },
+  {
+    "sentence": "Nghĩa là cần nói giúp đỡ người nghèo chứ sao lại hỗ trợ người nghèo?",
+    "start_time": 92.059998,
+    "end_time": 96.889999
+  },
+  {
+    "sentence": "Ấy vậy nhưng hiện nay, chúng ta thường gặp lối viết này trên nhiều tờ báo.",
+    "start_time": 100.870003,
+    "end_time": 105.389999
+  },
+  {
+    "sentence": "Xin dẫn một số tít trên báo: Bao giờ hỗ trợ vốn cho bà con ở bênh Mới - An Thới Đông?, Hỗ trợ hay bồi thường?, 45 giáo viên hỗ trợ đồng nghiệp ở Cần Giờ, Hỗ trợ học bổng cho sinh viên sang học ở Ấn Độ...",
+    "start_time": 106.510002,
+    "end_time": 123.379997
+  },
+  {
+    "sentence": "Vì sao vậy?",
+    "start_time": 124.879997,
+    "end_time": 125.610001
+  },
+  {
+    "sentence": "Không phải nhà báo không hiểu từ hỗ trợ.",
+    "start_time": 126.449997,
+    "end_time": 128.699997
+  },
+  {
+    "sentence": "Chúng ta thấy ở đây một nguyên nhân sâu xa trong phong tục, trong văn hoá người Việt.",
+    "start_time": 129.949997,
+    "end_time": 134.580002
+  },
+  {
+    "sentence": "Hơn thế nữa, có thể nói loại dùng sai này bắt nguồn từ triết lý nhân - quả trong tâm thức người Việt.",
+    "start_time": 135.699997,
+    "end_time": 142.119995
+  },
+  {
+    "sentence": "Có bao giờ bạn thắc mắc về cách nói trong những tình huống dưới đây không? a Qua Tết, thấy một gia đình lối xóm ăn uống lại thiếu thốn.",
+    "start_time": 143.970001,
+    "end_time": 154.929993
+  },
+  {
+    "sentence": "Một người mang bánh trái, thực phẩm sang với lời: Cô và các em ăn giúp tôi mấy thứ này, kẻo để lâu không được Nhà có tủ lạnh sao lại không để lâu được?.",
+    "start_time": 155.869995,
+    "end_time": 167.630005
+  },
+  {
+    "sentence": "Cho đấy, nhưng vẫn phải nói là ăn giúp.",
+    "start_time": 168.770004,
+    "end_time": 171.229996
+  },
+  {
+    "sentence": "Vậy giúp nhau là tình người, là triết lý lá lành đùm lá rách. b Một người bạn thân gặp hoàn cảnh khó khăn.",
+    "start_time": 172.070007,
+    "end_time": 181.119995
+  },
+  {
+    "sentence": "Chúng ta mang tiền tới giúp.",
+    "start_time": 182.009995,
+    "end_time": 183.380005
+  },
+  {
+    "sentence": "Biết bạn mình là người tự trọng và khí khái, nếu không tế nhị có thể người bạn sẽ từ chối thẳng thừng.",
+    "start_time": 184.570007,
+    "end_time": 191.539993
+  },
+  {
+    "sentence": "Giúp bạn đấy nhưng chúng ta vẫn nói: Có bao nhiêu đâu, chút đỉnh thôi mà Vả, giúp nhau lúc này mới quí chứ bình thường thì anh đâu có cần ba đồng bạc này. c Mẹ con đặt nhau đi trong công viên. d Ông già mù cùng đứa cháu dắt nhau đi hành khất.",
+    "start_time": 192.649994,
+    "end_time": 215.119995
+  },
+  {
+    "sentence": "Ở hai câu trên, chỉ có mẹ dắt con, cháu dắt ông.",
+    "start_time": 220.309998,
+    "end_time": 224.119995
+  },
+  {
+    "sentence": "Đây là sự dắt một chiều, sao lại nói là dắt nhau?",
+    "start_time": 224.880005,
+    "end_time": 228.330002
+  },
+  {
+    "sentence": "Ở ví dụ b, giúp một chiều nhưng vẫn dùng là giúp nhau!",
+    "start_time": 230.130005,
+    "end_time": 234.360001
+  },
+  {
+    "sentence": "Bên cạnh tình người, phải chăng ở đây còn có trong tiềm thức của chúng ta triết lý nhân - quả: Tôi giúp anh lúc này, tất có người khác giúp tôi lúc khó khăn.",
+    "start_time": 235.559998,
+    "end_time": 245.369995
+  },
+  {
+    "sentence": "Vậy là tôi thực hiện cái nợ đồng lần.",
+    "start_time": 246.229996,
+    "end_time": 248.470001
+  },
+  {
+    "sentence": "Và cũng như tôi, rồi anh cũng có dịp giúp đỡ người khác.",
+    "start_time": 249.630005,
+    "end_time": 253.059998
+  },
+  {
+    "sentence": "Như vậy, từ NHAU trong tiếng Việt không nhất thiết phải dùng với nghĩa hai chiều, có đi có lại.",
+    "start_time": 255.789993,
+    "end_time": 262.070007
+  },
+  {
+    "sentence": "Nó có thể được dùng với nghĩa một chiều.",
+    "start_time": 263.01001,
+    "end_time": 265.019989
+  },
+  {
+    "sentence": "Đó cũng chính là nguyên nhân dẫn tới cách dùng từ dễ dàng với nghĩa một chiều.",
+    "start_time": 266.230011,
+    "end_time": 270.48999
+  },
+  {
+    "sentence": "Ngoài ra cũng cần lưu ý tới một qui luật tâm lý: từ Hán - Việt hỗ trợ có sắc thái trang trọng nên rất thích hợp với những tên gọi, những tổ chức, những hoạt động xã hội có mục đích cao cả.",
+    "start_time": 271.75,
+    "end_time": 284.690002
+  },
+  {
+    "sentence": "Người ta dễ dàng bỏ qua cái nghĩa hai chiều của từ này là vì thế.",
+    "start_time": 285.980011,
+    "end_time": 290.339996
+  },
+  {
+    "sentence": "Xe phân khối lớn: Con đường định danh sự vật. Tên gọi sự vật chịu tác động của hai qui luật sau: a Hai sự vật khác nhau được gọi bằng hai tên khác nhau.",
+    "start_time": 296.709991,
+    "end_time": 310.910004
+  },
+  {
+    "sentence": "Người ta đặt tên cho một sự vật cốt để phân biệt nó với những sự vật khác.",
+    "start_time": 311.73999,
+    "end_time": 316.149994
+  },
+  {
+    "sentence": "Trong tên gọi nếu miêu tả được thuộc tính của sự vật thì càng tốt, nhưng đây không phải là điều cốt yếu. b Người ta luôn luôn có khuynh hướng với một cố gắng ngữ âm tối thiểu diễn đạt một nội dung tối đa.",
+    "start_time": 317.670013,
+    "end_time": 332.519989
+  },
+  {
+    "sentence": "Nghĩa là nói chung càng ngắn càng tốt.",
+    "start_time": 333.230011,
+    "end_time": 335.140015
+  },
+  {
+    "sentence": "Đây là nguyên lý tiết kiệm trong ngôn ngữ.",
+    "start_time": 335.98999,
+    "end_time": 338.130005
+  },
+  {
+    "sentence": "Chúng ta có một đối tượng là chiếc xe máy Honda có dung tích xilanh 70 phân khối.",
+    "start_time": 342.390015,
+    "end_time": 348.440002
+  },
+  {
+    "sentence": "Đối tượng này có thể được gọi bằng 3 tên khác nhau.",
+    "start_time": 349.649994,
+    "end_time": 352.589996
+  },
+  {
+    "sentence": "Bạn gọi là chiếc xe máy để phân biệt với chiếc xe đạp.",
+    "start_time": 353.570007,
+    "end_time": 356.76001
+  },
+  {
+    "sentence": "Gọi bằng chiếc Honda để phân biệt với chiếc Yamaha hay Simson.",
+    "start_time": 357.869995,
+    "end_time": 362.220001
+  },
+  {
+    "sentence": "Nhưng phải gọi là chiếc xe có dung tích xilanh là 70 phân khối để phân biệt với những xe có dung tích xilanh dưới 50 phân khối.",
+    "start_time": 363.619995,
+    "end_time": 372.149994
+  },
+  {
+    "sentence": "Nhưng tên gọi như vậy dài quá.",
+    "start_time": 373.579987,
+    "end_time": 375.329987
+  },
+  {
+    "sentence": "Cần đặt cho nó một tên khác ngắn gọn hơn.",
+    "start_time": 376.190002,
+    "end_time": 378.640015
+  },
+  {
+    "sentence": "Khi đặt tên gọi người ta cố gắng dùng một từ gợi lên được bản chất của đối tượng.",
+    "start_time": 380.429993,
+    "end_time": 385.290009
+  },
+  {
+    "sentence": "Do vậy mà có tên gọi xe phân khối lớn Một phân khối là một phân khối, là 1cm.",
+    "start_time": 386.529999,
+    "end_time": 394.600006
+  },
+  {
+    "sentence": "Làm gì có phân khối lớn và phân khối nhỏ.",
+    "start_time": 395.950012,
+    "end_time": 398.290009
+  },
+  {
+    "sentence": "Vậy xem phân khối lớn là một cách định danh sai về lôgích.",
+    "start_time": 399.48999,
+    "end_time": 403.130005
+  },
+  {
+    "sentence": "Nhưng tên gọi này được dùng rất phổ biến và trở thành một thuật ngữ hành chánh và pháp lí.",
+    "start_time": 404.25,
+    "end_time": 409.380005
+  },
+  {
+    "sentence": "Nó đã được chấp nhận, nay không sửa được nữa.",
+    "start_time": 410.390015,
+    "end_time": 413.190002
+  },
+  {
+    "sentence": "Giá như ban đầu người có trách nhiệm đặt cho nó tên gọi xe dung tích lớn thì tiếng Việt trong sáng hơn.",
+    "start_time": 414.660004,
+    "end_time": 421.359985
+  },
+  {
+    "sentence": "Đó cũng là một hiện tượng dùng sai từ ngữ theo... qui luật.",
+    "start_time": 422.429993,
+    "end_time": 425.600006
+  },
+  {
+    "sentence": "Quá trình định danh sự vật và hiện tượng trừu tượng cũng hoàn toàn tương tự.",
+    "start_time": 430.070007,
+    "end_time": 434.540009
+  },
+  {
+    "sentence": "Đã bao giờ bạn phải dịch cụm từ âm mưu diễn biến hoà bình sang tiếng Pháp hay tiếng Anh chưa?",
+    "start_time": 436.109985,
+    "end_time": 441.929993
+  },
+  {
+    "sentence": "Lúc đó hẳn bạn phải giải thích bằng một câu, đại để là am mưu lật đổ chế độ xã hội chủ nghĩa bằng con đường diễn biến hoà bình.",
+    "start_time": 443.25,
+    "end_time": 452.709991
+  },
+  {
+    "sentence": "Như vậy, tên gọi khó chấp nhận về phương diện lôgích này, âm mưu diễn biến hoà bình, được đặt ra cũng chỉ cốt để phân biệt với những âm mưu dùng vũ lực, dùng đảo chính quân sự... để xoá bỏ một chế độ.",
+    "start_time": 453.950012,
+    "end_time": 467.279999
+  },
+  {
+    "sentence": "Duyên do là vậy.",
+    "start_time": 468.170013,
+    "end_time": 469.160004
+  },
+  {
+    "sentence": "Cây cổ thụ: Đặc điểm loại hình tiếng Việt Trong tiếng Việt có những từ dùng đặt trước danh từ để định loại danh từ đó.",
+    "start_time": 475.369995,
+    "end_time": 485.23999
+  },
+  {
+    "sentence": "Chúng ta có cây tre, cây cà, cây thông, cây hồng, cây cải...",
+    "start_time": 486.369995,
+    "end_time": 490.630005
+  },
+  {
+    "sentence": "Người ta gọi cây là một loại từ từ định loại.",
+    "start_time": 491.929993,
+    "end_time": 495.359985
+  },
+  {
+    "sentence": "Ngày nay, nhiều người không biết rằng trong từ Hán Việt cổ thụ thì thụ nghĩa là cây.",
+    "start_time": 498.309998,
+    "end_time": 504.829987
+  },
+  {
+    "sentence": "Cho nên người ta coi cổ thụ cũng giống như tre, đa, thông, hồng... nên nó cũng thuộc loại cây.",
+    "start_time": 505.73999,
+    "end_time": 512.340027
+  },
+  {
+    "sentence": "Ay vậy là dẫn tới hiện tượng nói dư: cây cổ thụ.",
+    "start_time": 513.469971,
+    "end_time": 516.960022
+  },
+  {
+    "sentence": "Hai yếu tố gốc Hán sư, viên dùng để tạo ra tên gọi trợ một người làm một nghề nghiệp gì đó: kiến trúc sư, võ sư, Kỹ sư, giáo sư...",
+    "start_time": 520.52002,
+    "end_time": 532.090027
+  },
+  {
+    "sentence": "; nhân viên, giáo viên, uỷ viên, tiếp viên, học viên, đặc phái viên...",
+    "start_time": 532.609985,
+    "end_time": 537.549988
+  },
+  {
+    "sentence": "Từ viên khi đứng đầu sẽ trở một người giữ một chức vụ nào đó: viên chức, viên sĩ quan, viên chánh án, viên thư Ký...",
+    "start_time": 539.539978,
+    "end_time": 547.77002
+  },
+  {
+    "sentence": "Với vị trí này, có những người cho nó là một loại từ.",
+    "start_time": 549.48999,
+    "end_time": 553.099976
+  },
+  {
+    "sentence": "Do đó cũng dễ đi tới những lối nói dư: viên bác sĩ, viên kỹ sự.",
+    "start_time": 554.25,
+    "end_time": 559.630005
+  },
+  {
+    "sentence": "Chúng ta gặp hàng loạt lối nói dư liên quan tới loại từ và những yếu tố Hán - Việt tạo ra tên gọi chung người hoặc vật: người công nhân, người giáo viên, người kỹ sư, đường cái quan...",
+    "start_time": 561.049988,
+    "end_time": 574.51001
+  },
+  {
+    "sentence": "Người Việt không chú ý tới hiện tượng dư này lắm cho nên có những bài thơ hay vẫn chứa đựng lối nói dư này: Người chiến sĩ Ấy, ai đã gặp anh, không thể nào quên...",
+    "start_time": 575.909973,
+    "end_time": 588.669983
+  },
+  {
+    "sentence": "Hôm qua còn theo anh Đi ra đường quốc lộ...",
+    "start_time": 590.070007,
+    "end_time": 593.369995
+  },
+  {
+    "sentence": "Viếng bạn - Hoàng Lộc Có thể kể thêm ở đây, những đặc điểm về thanh điệu trong tiếng Việt cũng có khả năng tạo ra những cách nói sai được người Việt chấp nhận.",
+    "start_time": 594.809998,
+    "end_time": 607.349976
+  },
+  {
+    "sentence": "Về mặt tự nguyện, nói gái mại dâm đúng, nói gái mãi dâm không đúng.",
+    "start_time": 609.169983,
+    "end_time": 615.070007
+  },
+  {
+    "sentence": "Vì mại là bán, còn mãi là mua.",
+    "start_time": 615.909973,
+    "end_time": 618.809998
+  },
+  {
+    "sentence": "Nhưng hiện nay rất nhiều người nói gái mãi đâm.",
+    "start_time": 619.789978,
+    "end_time": 622.539978
+  },
+  {
+    "sentence": "Lỗi này bắt nguồn từ khuynh hướng về sự là hòa âm vực cùng cao hoặc cùng thấp giữa hai thanh điệu trong một từ ghép tiếng Việt.",
+    "start_time": 624.049988,
+    "end_time": 632.27002
+  },
+  {
+    "sentence": "Trong tiếng Việt, thanh điệu giữa hai tiếng trong một từ ghép thường hài hoà, thuộc cùng một âm vực.",
+    "start_time": 633.909973,
+    "end_time": 639.950012
+  },
+  {
+    "sentence": "Điều này hầu như đúng với các từ láy.",
+    "start_time": 641.130005,
+    "end_time": 643.219971
+  },
+  {
+    "sentence": "Tiếng Việt có hai âm vực, cao và thấp: Âm vực cao là các thanh: ngang - ngã - sắc Âm vực thấp là các thanh: huyền - hỏi - nặng Trong từ mại dâm, hai thanh nặng và ngang không cùng thuộc một khu vực. trong khi đó mãi đâm có hai thanh ngã và ngang lại cùng thuộc một âm vực nên dễ nói hơn.",
+    "start_time": 645.099976,
+    "end_time": 672.919983
+  },
+  {
+    "sentence": "Vì thế những người không hiểu nghĩa, không phân biệt hai từ mại, mãi thường nói mại thành mãi dâm.",
+    "start_time": 673.969971,
+    "end_time": 681.039978
+  },
+  {
+    "sentence": "Cũng lí do này mà bán nước cầu vinh lẽ ra phải là mại quốc cầu vinh, nhưng trong hát tuồng người ta lại mắng: đồ mãi quốc cầu vinh.",
+    "start_time": 682.659973,
+    "end_time": 693.650024
+  },
+  {
+    "sentence": "Điều này cũng giải thích vì sao tư sản mại bảng cùng âm vực thấp nặng - hỏi thì không ai nói nhầm thành tư sản mãi bản.",
+    "start_time": 697.580017,
+    "end_time": 707.47998
+  },
+  {
+    "sentence": "Còn các thầy thuốc đọc thành bệnh mãn tính cùng âm vực cao ngã - sắc chứ không đọc bệnh mạn tính.",
+    "start_time": 708.830017,
+    "end_time": 716.77002
+  },
+  {
+    "sentence": "Cũng vì vậy chúng ta không nói trú sở mà nói trụ sở, lối nói hai thanh cùng thuộc âm vực thấp nặng - hỏi.",
+    "start_time": 718.590027,
+    "end_time": 727.570007
+  },
+  {
+    "sentence": "Một điều cần lưu ý là nhiều nhà nghiên cứu nhận thấy rằng trong quá trình phát triển, tiếng Việt có sự thay đổi về âm vực: trước đây âm vực cao là: ghi - hỏi - sắc âm vực thấp là: huyền - ngã - nặng.",
+    "start_time": 731.380005,
+    "end_time": 745.820007
+  },
+  {
+    "sentence": "Ấy thế nên đồng dao mới có câu: ông giẳng ông giăng, ông giằng búi tóc, ông khóc ông cười...",
+    "start_time": 746.849976,
+    "end_time": 753.840027
+  },
+  {
+    "sentence": "mà không phải ông giắng ông giăng, hoặc trong phá vây của Phù Thăng, anh du kích mở đầu lời gọi loa bằng A - lổ, a - lô. Còn hiện nay, khi mở đầu cuộc trả lời điện thoại chúng ta thường A - lố chứ không phải A - lổ nữa.",
+    "start_time": 755.059998,
+    "end_time": 774.580017
+  },
+  {
+    "sentence": "Vậy là, trong thực tế tiếng Việt đã thành thói quen dùng từ mại dâm.",
+    "start_time": 780.169983,
+    "end_time": 784.77002
+  },
+  {
+    "sentence": "Một thói quen ngôn ngữ đã bắt rễ trong xã hội thì rất khó thay đổi.",
+    "start_time": 785.859985,
+    "end_time": 789.960022
+  },
+  {
+    "sentence": "Trên báo Nhân Dân cách đây 25 năm, năm 1977, Vương Thịnh đã viết bài Qua thực tế... cho thấy chỉ ra lỗi ngữ pháp trong loại câu này và lưu ý rằng kiểu đặt câu sai này gặp nhan nhản trên báo và đài.",
+    "start_time": 791.419983,
+    "end_time": 808.960022
+  },
+  {
+    "sentence": "Rồi hàng loạt bài viết, bài nói và sách tiếng Việt phân tích về kiểu câu sai Qua... cho thấy....",
+    "start_time": 809.960022,
+    "end_time": 817.539978
+  },
+  {
+    "sentence": "Nhưng nay lỗi này vẫn xuất hiện nhiều trên các phương tiện truyền thông đại chúng.",
+    "start_time": 819.299988,
+    "end_time": 823.219971
+  },
+  {
+    "sentence": "Bởi khi Vương Thịnh phê phán kiểu nói này thì nó đã ăn sâu vào xã hội, trẻ em lớn lên được nghe người lớn nói vậy, chúng bắt chước theo, thành thói quen không sửa được nữa.",
+    "start_time": 824.280029,
+    "end_time": 835.72998
+  },
+  {
+    "sentence": "Hiện tượng sai nào vừa mới ló ra, có nguy cơ trở thành đại chúng hoá, nếu được phân tích kịp thời và thích đáng thì có thể dẹp được.",
+    "start_time": 836.890015,
+    "end_time": 845.549988
+  },
+  {
+    "sentence": "Chẳng hạn, mươi năm trước đây, một tờ báo trong một loạt bài bàn về văn hoá tốc độ có rất nhiều câu dùng từ tốc độ một cách vô nghĩa như: nhịp sống tốc độ, thời đại tốc độ, chạy theo tốc độ, Hãy tốc độ lên, Tôi từng bị choáng vì tốc độ...",
+    "start_time": 847.059998,
+    "end_time": 865.099976
+  },
+  {
+    "sentence": "Tôi có trực tiếp góp ý, toà soạn tiếp nhận một cách thiện chí, không dùng nữa.",
+    "start_time": 867.609985,
+    "end_time": 872.809998
+  },
+  {
+    "sentence": "Thế là một lối sai theo kiểu nói tắt nhà em hoàn cảnh lắm, đơn vị này có vấn đề... đã được loại đi.",
+    "start_time": 873.76001,
+    "end_time": 881.539978
+  },
+  {
+    "sentence": "Thành phố Hồ Chí Minh tháng 12. 2001 CÓ NHỮNG TỪ PHÁP GỐC VIỆT Vay mượn tiếng nước khác để làm phong phú tiếng nói của dân tộc mình là một quá trình tất yếu trong sự phát triển của mọi ngôn ngữ.",
+    "start_time": 883.340027,
+    "end_time": 906.530029
+  },
+  {
+    "sentence": "Tiếng Pháp không phải là một ngoại lệ: có rất nhiều từ Pháp có nguồn gốc nước ngoài.",
+    "start_time": 907.809998,
+    "end_time": 915.48999
+  },
+  {
+    "sentence": "Theo Henriette Walter xem Từ điển các từ có nguồn gốc nước ngoài, nxb Larousse, 1991, trong tiếng Pháp có 8088 từ Pháp được vay mượn từ các thứ tiếng khác, trong đó có 226 từ có nguồn gốc Á châu.",
+    "start_time": 916.900024,
+    "end_time": 937.780029
+  },
+  {
+    "sentence": "Chẳng hạn, từ saron - quần xà lỏn - là một từ có nguồn gốc Mã Lai.",
+    "start_time": 939.119995,
+    "end_time": 944.630005
+  },
+  {
+    "sentence": "Đó là từ sà rông.",
+    "start_time": 945.299988,
+    "end_time": 946.599976
+  },
+  {
+    "sentence": "Nó vào tiếng Pháp từ năm 1894.",
+    "start_time": 947.51001,
+    "end_time": 949.580017
+  },
+  {
+    "sentence": "Vay mượn từ ngữ thường để bổ khuyết vào những chỗ còn trống vắng trong kho từ vựng của một dân tộc.",
+    "start_time": 949.580017,
+    "end_time": 959.700012
+  },
+  {
+    "sentence": "Nhưng cũng có khi vay mượn để diễn đạt những sắc thái riêng biệt mà những từ tương ứng trong ngôn ngữ của dân tộc mình không diễn đạt hết.",
+    "start_time": 960.640015,
+    "end_time": 968.219971
+  },
+  {
+    "sentence": "Đó là trường hợp của từ Pháp gốc Việt Tết, Bô Dôi bộ đội, Dôi Mơi đổi mới...",
+    "start_time": 969.869995,
+    "end_time": 979.26001
+  },
+  {
+    "sentence": "Năm 1993, trên báo Le Monde, một phóng viên Pháp khi viết về cảnh một chiều đông Hà Nội đổi mới đã để nguyên dạng từ mũ cối:.. những thanh niên mang Mucôi.",
+    "start_time": 982.48999,
+    "end_time": 996.01001
+  },
+  {
+    "sentence": "Năm 1953, trong tập Những phóng sự từ đồng lúa, dưới bức ảnh chụp cảnh mấy người đang ngồi họp quanh một cây đèn dầu, một phóng viên Ba Lan đã chú thích một câu tiếng Ba Lan nhưng giữ nguyên từ họp: Wietnamczyzy lubia NHỮNG Người Việt Nam thích hợp.",
+    "start_time": 1000.26001,
+    "end_time": 1023.570007
+  },
+  {
+    "sentence": "Tiếng Ba Lan cũng có động từ và danh từ họp nhưng để diễn đạt được sắc thái đặc thù của từ họp trong tiếng Việt, phóng viên nọ đã dùng nguyên từ họp, có điều đã chuyển sang số nhiều theo qui tắc tiếng Ba Lan: hop - > hopy.",
+    "start_time": 1025.22998,
+    "end_time": 1040.699951
+  },
+  {
+    "sentence": "Ở cuối trang, người ta lại chua nghĩa cho từ họp bằng tiếng Ba Lan họp: zebranie.",
+    "start_time": 1042.199951,
+    "end_time": 1051.050049
+  },
+  {
+    "sentence": "Thế là, khi nhập một từ nước ngoài vào tiếng nước mình thì từ ngữ đó đã được biến đổi cho phù hợp với loại hình của tiếng nước mình.",
+    "start_time": 1053.5,
+    "end_time": 1061.449951
+  },
+  {
+    "sentence": "Chẳng hạn, mọi từ Pháp nhập vào tiếng Việt đều phải thanh điệu hoá: fromage - > pho mát, phô mai; oeuf au plat - > trứng ốp la, trứng lập là; ressort - > lò xo; clé> cờ lê, lắc lê; chaland> sà lan...",
+    "start_time": 1064.939941,
+    "end_time": 1093.680054
+  },
+  {
+    "sentence": "Cũng vậy, những từ Việt khi nhập vào tiếng Pháp, một mặt phải phi thanh điệu hoá, mặt khác phải số nhiều hoá khi danh từ chuyển sang số nhiều, hoặc phải trường độ hoá - những biến đổi về ngôn điệu cho phù hợp với tiếng Pháp.",
+    "start_time": 1095.699951,
+    "end_time": 1111.01001
+  },
+  {
+    "sentence": "Trong quyển Kho tàng các từ xa lạ Trésors des mots exotiques, nxb Belin, 1986, tác giả Jean - Paul Colin đã dẫn ra ít nhất là 4 từ tiếng Pháp gốc Việt mà chưa thấy ai nhắc tới: con gái, nem, nhà quê, nước mắm.",
+    "start_time": 1113.030029,
+    "end_time": 1133.25
+  },
+  {
+    "sentence": "Ông dẫn ra một câu trong tác phẩm Làng quê Le village in năm 1837 của Raymond Jean: Tôi còn đi dọc theo bến cảng trong mùi mặn nồng của nước mắm và cá khô.",
+    "start_time": 1134.699951,
+    "end_time": 1149.140015
+  },
+  {
+    "sentence": "Như vậy, ít nhất từ nước mắm đã vào tiếng Pháp hơn 150 năm nay.",
+    "start_time": 1150.540039,
+    "end_time": 1155.459961
+  },
+  {
+    "sentence": "Vì tiếng Pháp không có dấu á trỏ nguyên âm a ngắn, nên mắm viết thành mâm.",
+    "start_time": 1156.48999,
+    "end_time": 1162.130005
+  },
+  {
+    "sentence": "Ông giải thích đó là thứ nước chấm cổ truyền của người Việt Nam, thường dùng để chấm các món ăn phương Đông như cá rán, nems...",
+    "start_time": 1163.280029,
+    "end_time": 1171.48999
+  },
+  {
+    "sentence": "tr. 156.",
+    "start_time": 1172.449951,
+    "end_time": 1173.75
+  },
+  {
+    "sentence": "Vậy là từ nem chả giò khi vào tiếng Pháp đã được số nhiều hoá, thành nems.",
+    "start_time": 1174.910034,
+    "end_time": 1180.680054
+  },
+  {
+    "sentence": "Cũng trong quyển trên, J. P Colin viết congai hay còn viết là congaye là một từ gốc Annam.",
+    "start_time": 1182.689941,
+    "end_time": 1192.22998
+  },
+  {
+    "sentence": "Ông viết tiếp trong tiếng Việt congai có nghĩ là la fille, trỏ một phụ nữ còn trẻ.",
+    "start_time": 1193.420044,
+    "end_time": 1200.569946
+  },
+  {
+    "sentence": "Trong quyển Hiểu biết về phương Đông viết cách đây hơn 100 năm 1895, Paul Claudel đã viết le couple de nhaqués một đôi nhà quê: Họ cung kính cúi chào trong khi cặp nhaqués đeo giỏ đang tìm nhặt cá mú trong những vũng nước ruộng dưới trời mưa phùn và đường trơn như mỡ.",
+    "start_time": 1201.410034,
+    "end_time": 1231.140015
+  },
+  {
+    "sentence": "Ở đây, từ qué tiếng Pháp đọc như quê tiếng Việt, nên là quê được viết thành nhaqué rồi số nhiều hoá thành nhaqués.",
+    "start_time": 1232.339966,
+    "end_time": 1241.859985
+  },
+  {
+    "sentence": "Sungsim college, Pusan, 8 / 97 KTNN, số 259, 1997",
+    "start_time": 1245.449951,
+    "end_time": 1254.77002
+  }
+]

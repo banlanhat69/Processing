@@ -1,0 +1,708 @@
+<?xml version="1.0" ?>
+<smil xmlns="http://www.w3.org/2001/SMIL20/">
+  <head>
+    <meta name="dtb:totalElapsedTime" content="2018.590s"/>
+  </head>
+  <body>
+    <par id="par_1">
+      <text src="06.xml#sent_1"/>
+      <audio src="06.wav" clipBegin="2.370000s" clipEnd="4.810000s"/>
+    </par>
+    <par id="par_2">
+      <text src="06.xml#sent_2"/>
+      <audio src="06.wav" clipBegin="9.910000s" clipEnd="21.230000s"/>
+    </par>
+    <par id="par_3">
+      <text src="06.xml#sent_3"/>
+      <audio src="06.wav" clipBegin="22.290001s" clipEnd="25.680000s"/>
+    </par>
+    <par id="par_4">
+      <text src="06.xml#sent_4"/>
+      <audio src="06.wav" clipBegin="27.629999s" clipEnd="42.820000s"/>
+    </par>
+    <par id="par_5">
+      <text src="06.xml#sent_5"/>
+      <audio src="06.wav" clipBegin="44.779999s" clipEnd="58.209999s"/>
+    </par>
+    <par id="par_6">
+      <text src="06.xml#sent_6"/>
+      <audio src="06.wav" clipBegin="59.919998s" clipEnd="66.540001s"/>
+    </par>
+    <par id="par_7">
+      <text src="06.xml#sent_7"/>
+      <audio src="06.wav" clipBegin="71.279999s" clipEnd="115.239998s"/>
+    </par>
+    <par id="par_8">
+      <text src="06.xml#sent_8"/>
+      <audio src="06.wav" clipBegin="115.900002s" clipEnd="121.320000s"/>
+    </par>
+    <par id="par_9">
+      <text src="06.xml#sent_9"/>
+      <audio src="06.wav" clipBegin="122.639999s" clipEnd="132.000000s"/>
+    </par>
+    <par id="par_10">
+      <text src="06.xml#sent_10"/>
+      <audio src="06.wav" clipBegin="133.380005s" clipEnd="135.380005s"/>
+    </par>
+    <par id="par_11">
+      <text src="06.xml#sent_11"/>
+      <audio src="06.wav" clipBegin="136.820007s" clipEnd="160.369995s"/>
+    </par>
+    <par id="par_12">
+      <text src="06.xml#sent_12"/>
+      <audio src="06.wav" clipBegin="162.300003s" clipEnd="167.550003s"/>
+    </par>
+    <par id="par_13">
+      <text src="06.xml#sent_13"/>
+      <audio src="06.wav" clipBegin="170.009995s" clipEnd="180.020004s"/>
+    </par>
+    <par id="par_14">
+      <text src="06.xml#sent_14"/>
+      <audio src="06.wav" clipBegin="181.210007s" clipEnd="184.929993s"/>
+    </par>
+    <par id="par_15">
+      <text src="06.xml#sent_15"/>
+      <audio src="06.wav" clipBegin="186.360001s" clipEnd="195.139999s"/>
+    </par>
+    <par id="par_16">
+      <text src="06.xml#sent_16"/>
+      <audio src="06.wav" clipBegin="196.759995s" clipEnd="212.059998s"/>
+    </par>
+    <par id="par_17">
+      <text src="06.xml#sent_17"/>
+      <audio src="06.wav" clipBegin="213.699997s" clipEnd="219.639999s"/>
+    </par>
+    <par id="par_18">
+      <text src="06.xml#sent_18"/>
+      <audio src="06.wav" clipBegin="221.720001s" clipEnd="233.899994s"/>
+    </par>
+    <par id="par_19">
+      <text src="06.xml#sent_19"/>
+      <audio src="06.wav" clipBegin="235.190002s" clipEnd="243.970001s"/>
+    </par>
+    <par id="par_20">
+      <text src="06.xml#sent_20"/>
+      <audio src="06.wav" clipBegin="245.160004s" clipEnd="248.199997s"/>
+    </par>
+    <par id="par_21">
+      <text src="06.xml#sent_21"/>
+      <audio src="06.wav" clipBegin="248.830002s" clipEnd="251.490005s"/>
+    </par>
+    <par id="par_22">
+      <text src="06.xml#sent_22"/>
+      <audio src="06.wav" clipBegin="253.179993s" clipEnd="268.140015s"/>
+    </par>
+    <par id="par_23">
+      <text src="06.xml#sent_23"/>
+      <audio src="06.wav" clipBegin="269.859985s" clipEnd="276.980011s"/>
+    </par>
+    <par id="par_24">
+      <text src="06.xml#sent_24"/>
+      <audio src="06.wav" clipBegin="279.799988s" clipEnd="287.589996s"/>
+    </par>
+    <par id="par_25">
+      <text src="06.xml#sent_25"/>
+      <audio src="06.wav" clipBegin="288.500000s" clipEnd="327.820007s"/>
+    </par>
+    <par id="par_26">
+      <text src="06.xml#sent_26"/>
+      <audio src="06.wav" clipBegin="330.579987s" clipEnd="341.899994s"/>
+    </par>
+    <par id="par_27">
+      <text src="06.xml#sent_27"/>
+      <audio src="06.wav" clipBegin="343.500000s" clipEnd="344.820007s"/>
+    </par>
+    <par id="par_28">
+      <text src="06.xml#sent_28"/>
+      <audio src="06.wav" clipBegin="345.010010s" clipEnd="349.649994s"/>
+    </par>
+    <par id="par_29">
+      <text src="06.xml#sent_29"/>
+      <audio src="06.wav" clipBegin="353.119995s" clipEnd="366.010010s"/>
+    </par>
+    <par id="par_30">
+      <text src="06.xml#sent_30"/>
+      <audio src="06.wav" clipBegin="367.119995s" clipEnd="370.160004s"/>
+    </par>
+    <par id="par_31">
+      <text src="06.xml#sent_31"/>
+      <audio src="06.wav" clipBegin="371.260010s" clipEnd="390.959991s"/>
+    </par>
+    <par id="par_32">
+      <text src="06.xml#sent_32"/>
+      <audio src="06.wav" clipBegin="392.209991s" clipEnd="404.500000s"/>
+    </par>
+    <par id="par_33">
+      <text src="06.xml#sent_33"/>
+      <audio src="06.wav" clipBegin="405.320007s" clipEnd="409.149994s"/>
+    </par>
+    <par id="par_34">
+      <text src="06.xml#sent_34"/>
+      <audio src="06.wav" clipBegin="413.040009s" clipEnd="414.519989s"/>
+    </par>
+    <par id="par_35">
+      <text src="06.xml#sent_35"/>
+      <audio src="06.wav" clipBegin="415.269989s" clipEnd="420.679993s"/>
+    </par>
+    <par id="par_36">
+      <text src="06.xml#sent_36"/>
+      <audio src="06.wav" clipBegin="421.649994s" clipEnd="441.720001s"/>
+    </par>
+    <par id="par_37">
+      <text src="06.xml#sent_37"/>
+      <audio src="06.wav" clipBegin="443.279999s" clipEnd="453.179993s"/>
+    </par>
+    <par id="par_38">
+      <text src="06.xml#sent_38"/>
+      <audio src="06.wav" clipBegin="456.109985s" clipEnd="466.089996s"/>
+    </par>
+    <par id="par_39">
+      <text src="06.xml#sent_39"/>
+      <audio src="06.wav" clipBegin="466.420013s" clipEnd="475.809998s"/>
+    </par>
+    <par id="par_40">
+      <text src="06.xml#sent_40"/>
+      <audio src="06.wav" clipBegin="477.459991s" clipEnd="485.470001s"/>
+    </par>
+    <par id="par_41">
+      <text src="06.xml#sent_41"/>
+      <audio src="06.wav" clipBegin="487.109985s" clipEnd="493.410004s"/>
+    </par>
+    <par id="par_42">
+      <text src="06.xml#sent_42"/>
+      <audio src="06.wav" clipBegin="494.480011s" clipEnd="499.070007s"/>
+    </par>
+    <par id="par_43">
+      <text src="06.xml#sent_43"/>
+      <audio src="06.wav" clipBegin="501.100006s" clipEnd="507.790009s"/>
+    </par>
+    <par id="par_44">
+      <text src="06.xml#sent_44"/>
+      <audio src="06.wav" clipBegin="509.519989s" clipEnd="515.559998s"/>
+    </par>
+    <par id="par_45">
+      <text src="06.xml#sent_45"/>
+      <audio src="06.wav" clipBegin="517.590027s" clipEnd="522.229980s"/>
+    </par>
+    <par id="par_46">
+      <text src="06.xml#sent_46"/>
+      <audio src="06.wav" clipBegin="525.719971s" clipEnd="528.419983s"/>
+    </par>
+    <par id="par_47">
+      <text src="06.xml#sent_47"/>
+      <audio src="06.wav" clipBegin="529.530029s" clipEnd="529.979980s"/>
+    </par>
+    <par id="par_48">
+      <text src="06.xml#sent_48"/>
+      <audio src="06.wav" clipBegin="530.609985s" clipEnd="541.549988s"/>
+    </par>
+    <par id="par_49">
+      <text src="06.xml#sent_49"/>
+      <audio src="06.wav" clipBegin="542.979980s" clipEnd="552.960022s"/>
+    </par>
+    <par id="par_50">
+      <text src="06.xml#sent_50"/>
+      <audio src="06.wav" clipBegin="554.239990s" clipEnd="557.739990s"/>
+    </par>
+    <par id="par_51">
+      <text src="06.xml#sent_51"/>
+      <audio src="06.wav" clipBegin="558.630005s" clipEnd="561.630005s"/>
+    </par>
+    <par id="par_52">
+      <text src="06.xml#sent_52"/>
+      <audio src="06.wav" clipBegin="562.750000s" clipEnd="565.450012s"/>
+    </par>
+    <par id="par_53">
+      <text src="06.xml#sent_53"/>
+      <audio src="06.wav" clipBegin="566.919983s" clipEnd="579.659973s"/>
+    </par>
+    <par id="par_54">
+      <text src="06.xml#sent_54"/>
+      <audio src="06.wav" clipBegin="581.200012s" clipEnd="585.760010s"/>
+    </par>
+    <par id="par_55">
+      <text src="06.xml#sent_55"/>
+      <audio src="06.wav" clipBegin="587.179993s" clipEnd="598.590027s"/>
+    </par>
+    <par id="par_56">
+      <text src="06.xml#sent_56"/>
+      <audio src="06.wav" clipBegin="599.869995s" clipEnd="607.239990s"/>
+    </par>
+    <par id="par_57">
+      <text src="06.xml#sent_57"/>
+      <audio src="06.wav" clipBegin="609.440002s" clipEnd="621.869995s"/>
+    </par>
+    <par id="par_58">
+      <text src="06.xml#sent_58"/>
+      <audio src="06.wav" clipBegin="624.520020s" clipEnd="644.859985s"/>
+    </par>
+    <par id="par_59">
+      <text src="06.xml#sent_59"/>
+      <audio src="06.wav" clipBegin="646.210022s" clipEnd="659.659973s"/>
+    </par>
+    <par id="par_60">
+      <text src="06.xml#sent_60"/>
+      <audio src="06.wav" clipBegin="660.849976s" clipEnd="663.789978s"/>
+    </par>
+    <par id="par_61">
+      <text src="06.xml#sent_61"/>
+      <audio src="06.wav" clipBegin="666.909973s" clipEnd="673.940002s"/>
+    </par>
+    <par id="par_62">
+      <text src="06.xml#sent_62"/>
+      <audio src="06.wav" clipBegin="679.900024s" clipEnd="686.710022s"/>
+    </par>
+    <par id="par_63">
+      <text src="06.xml#sent_63"/>
+      <audio src="06.wav" clipBegin="686.710022s" clipEnd="711.299988s"/>
+    </par>
+    <par id="par_64">
+      <text src="06.xml#sent_64"/>
+      <audio src="06.wav" clipBegin="711.299988s" clipEnd="714.340027s"/>
+    </par>
+    <par id="par_65">
+      <text src="06.xml#sent_65"/>
+      <audio src="06.wav" clipBegin="718.799988s" clipEnd="729.400024s"/>
+    </par>
+    <par id="par_66">
+      <text src="06.xml#sent_66"/>
+      <audio src="06.wav" clipBegin="730.799988s" clipEnd="741.739990s"/>
+    </par>
+    <par id="par_67">
+      <text src="06.xml#sent_67"/>
+      <audio src="06.wav" clipBegin="743.020020s" clipEnd="762.489990s"/>
+    </par>
+    <par id="par_68">
+      <text src="06.xml#sent_68"/>
+      <audio src="06.wav" clipBegin="764.500000s" clipEnd="776.549988s"/>
+    </par>
+    <par id="par_69">
+      <text src="06.xml#sent_69"/>
+      <audio src="06.wav" clipBegin="779.719971s" clipEnd="785.900024s"/>
+    </par>
+    <par id="par_70">
+      <text src="06.xml#sent_70"/>
+      <audio src="06.wav" clipBegin="787.330017s" clipEnd="794.489990s"/>
+    </par>
+    <par id="par_71">
+      <text src="06.xml#sent_71"/>
+      <audio src="06.wav" clipBegin="795.640015s" clipEnd="800.460022s"/>
+    </par>
+    <par id="par_72">
+      <text src="06.xml#sent_72"/>
+      <audio src="06.wav" clipBegin="801.229980s" clipEnd="803.349976s"/>
+    </par>
+    <par id="par_73">
+      <text src="06.xml#sent_73"/>
+      <audio src="06.wav" clipBegin="805.109985s" clipEnd="810.940002s"/>
+    </par>
+    <par id="par_74">
+      <text src="06.xml#sent_74"/>
+      <audio src="06.wav" clipBegin="814.929993s" clipEnd="831.809998s"/>
+    </par>
+    <par id="par_75">
+      <text src="06.xml#sent_75"/>
+      <audio src="06.wav" clipBegin="833.000000s" clipEnd="841.479980s"/>
+    </par>
+    <par id="par_76">
+      <text src="06.xml#sent_76"/>
+      <audio src="06.wav" clipBegin="844.289978s" clipEnd="855.770020s"/>
+    </par>
+    <par id="par_77">
+      <text src="06.xml#sent_77"/>
+      <audio src="06.wav" clipBegin="857.900024s" clipEnd="860.460022s"/>
+    </par>
+    <par id="par_78">
+      <text src="06.xml#sent_78"/>
+      <audio src="06.wav" clipBegin="861.280029s" clipEnd="870.690002s"/>
+    </par>
+    <par id="par_79">
+      <text src="06.xml#sent_79"/>
+      <audio src="06.wav" clipBegin="871.479980s" clipEnd="873.239990s"/>
+    </par>
+    <par id="par_80">
+      <text src="06.xml#sent_80"/>
+      <audio src="06.wav" clipBegin="875.400024s" clipEnd="884.239990s"/>
+    </par>
+    <par id="par_81">
+      <text src="06.xml#sent_81"/>
+      <audio src="06.wav" clipBegin="885.380005s" clipEnd="895.590027s"/>
+    </par>
+    <par id="par_82">
+      <text src="06.xml#sent_82"/>
+      <audio src="06.wav" clipBegin="899.179993s" clipEnd="906.659973s"/>
+    </par>
+    <par id="par_83">
+      <text src="06.xml#sent_83"/>
+      <audio src="06.wav" clipBegin="908.020020s" clipEnd="918.090027s"/>
+    </par>
+    <par id="par_84">
+      <text src="06.xml#sent_84"/>
+      <audio src="06.wav" clipBegin="921.760010s" clipEnd="924.849976s"/>
+    </par>
+    <par id="par_85">
+      <text src="06.xml#sent_85"/>
+      <audio src="06.wav" clipBegin="925.799988s" clipEnd="928.400024s"/>
+    </par>
+    <par id="par_86">
+      <text src="06.xml#sent_86"/>
+      <audio src="06.wav" clipBegin="929.460022s" clipEnd="941.590027s"/>
+    </par>
+    <par id="par_87">
+      <text src="06.xml#sent_87"/>
+      <audio src="06.wav" clipBegin="943.250000s" clipEnd="951.359985s"/>
+    </par>
+    <par id="par_88">
+      <text src="06.xml#sent_88"/>
+      <audio src="06.wav" clipBegin="952.330017s" clipEnd="959.750000s"/>
+    </par>
+    <par id="par_89">
+      <text src="06.xml#sent_89"/>
+      <audio src="06.wav" clipBegin="960.719971s" clipEnd="972.669983s"/>
+    </par>
+    <par id="par_90">
+      <text src="06.xml#sent_90"/>
+      <audio src="06.wav" clipBegin="973.390015s" clipEnd="996.520020s"/>
+    </par>
+    <par id="par_91">
+      <text src="06.xml#sent_91"/>
+      <audio src="06.wav" clipBegin="997.609985s" clipEnd="1003.750000s"/>
+    </par>
+    <par id="par_92">
+      <text src="06.xml#sent_92"/>
+      <audio src="06.wav" clipBegin="1004.880005s" clipEnd="1048.219971s"/>
+    </par>
+    <par id="par_93">
+      <text src="06.xml#sent_93"/>
+      <audio src="06.wav" clipBegin="1049.050049s" clipEnd="1071.459961s"/>
+    </par>
+    <par id="par_94">
+      <text src="06.xml#sent_94"/>
+      <audio src="06.wav" clipBegin="1073.650024s" clipEnd="1107.449951s"/>
+    </par>
+    <par id="par_95">
+      <text src="06.xml#sent_95"/>
+      <audio src="06.wav" clipBegin="1108.479980s" clipEnd="1112.410034s"/>
+    </par>
+    <par id="par_96">
+      <text src="06.xml#sent_96"/>
+      <audio src="06.wav" clipBegin="1112.930054s" clipEnd="1117.579956s"/>
+    </par>
+    <par id="par_97">
+      <text src="06.xml#sent_97"/>
+      <audio src="06.wav" clipBegin="1120.760010s" clipEnd="1121.599976s"/>
+    </par>
+    <par id="par_98">
+      <text src="06.xml#sent_98"/>
+      <audio src="06.wav" clipBegin="1121.900024s" clipEnd="1124.359985s"/>
+    </par>
+    <par id="par_99">
+      <text src="06.xml#sent_99"/>
+      <audio src="06.wav" clipBegin="1125.880005s" clipEnd="1171.770020s"/>
+    </par>
+    <par id="par_100">
+      <text src="06.xml#sent_100"/>
+      <audio src="06.wav" clipBegin="1172.469971s" clipEnd="1191.579956s"/>
+    </par>
+    <par id="par_101">
+      <text src="06.xml#sent_101"/>
+      <audio src="06.wav" clipBegin="1192.339966s" clipEnd="1194.170044s"/>
+    </par>
+    <par id="par_102">
+      <text src="06.xml#sent_102"/>
+      <audio src="06.wav" clipBegin="1195.469971s" clipEnd="1240.569946s"/>
+    </par>
+    <par id="par_103">
+      <text src="06.xml#sent_103"/>
+      <audio src="06.wav" clipBegin="1241.810059s" clipEnd="1255.689941s"/>
+    </par>
+    <par id="par_104">
+      <text src="06.xml#sent_104"/>
+      <audio src="06.wav" clipBegin="1256.420044s" clipEnd="1257.459961s"/>
+    </par>
+    <par id="par_105">
+      <text src="06.xml#sent_105"/>
+      <audio src="06.wav" clipBegin="1258.040039s" clipEnd="1259.689941s"/>
+    </par>
+    <par id="par_106">
+      <text src="06.xml#sent_106"/>
+      <audio src="06.wav" clipBegin="1260.229980s" clipEnd="1261.780029s"/>
+    </par>
+    <par id="par_107">
+      <text src="06.xml#sent_107"/>
+      <audio src="06.wav" clipBegin="1262.979980s" clipEnd="1288.359985s"/>
+    </par>
+    <par id="par_108">
+      <text src="06.xml#sent_108"/>
+      <audio src="06.wav" clipBegin="1291.079956s" clipEnd="1292.140015s"/>
+    </par>
+    <par id="par_109">
+      <text src="06.xml#sent_109"/>
+      <audio src="06.wav" clipBegin="1292.550049s" clipEnd="1294.040039s"/>
+    </par>
+    <par id="par_110">
+      <text src="06.xml#sent_110"/>
+      <audio src="06.wav" clipBegin="1294.589966s" clipEnd="1334.579956s"/>
+    </par>
+    <par id="par_111">
+      <text src="06.xml#sent_111"/>
+      <audio src="06.wav" clipBegin="1335.329956s" clipEnd="1370.949951s"/>
+    </par>
+    <par id="par_112">
+      <text src="06.xml#sent_112"/>
+      <audio src="06.wav" clipBegin="1374.579956s" clipEnd="1377.380005s"/>
+    </par>
+    <par id="par_113">
+      <text src="06.xml#sent_113"/>
+      <audio src="06.wav" clipBegin="1378.189941s" clipEnd="1379.910034s"/>
+    </par>
+    <par id="par_114">
+      <text src="06.xml#sent_114"/>
+      <audio src="06.wav" clipBegin="1380.709961s" clipEnd="1413.060059s"/>
+    </par>
+    <par id="par_115">
+      <text src="06.xml#sent_115"/>
+      <audio src="06.wav" clipBegin="1413.920044s" clipEnd="1419.829956s"/>
+    </par>
+    <par id="par_116">
+      <text src="06.xml#sent_116"/>
+      <audio src="06.wav" clipBegin="1422.439941s" clipEnd="1423.650024s"/>
+    </par>
+    <par id="par_117">
+      <text src="06.xml#sent_117"/>
+      <audio src="06.wav" clipBegin="1424.339966s" clipEnd="1462.180054s"/>
+    </par>
+    <par id="par_118">
+      <text src="06.xml#sent_118"/>
+      <audio src="06.wav" clipBegin="1462.979980s" clipEnd="1489.630005s"/>
+    </par>
+    <par id="par_119">
+      <text src="06.xml#sent_119"/>
+      <audio src="06.wav" clipBegin="1490.819946s" clipEnd="1491.349976s"/>
+    </par>
+    <par id="par_120">
+      <text src="06.xml#sent_120"/>
+      <audio src="06.wav" clipBegin="1492.030029s" clipEnd="1495.579956s"/>
+    </par>
+    <par id="par_121">
+      <text src="06.xml#sent_121"/>
+      <audio src="06.wav" clipBegin="1496.359985s" clipEnd="1507.229980s"/>
+    </par>
+    <par id="par_122">
+      <text src="06.xml#sent_122"/>
+      <audio src="06.wav" clipBegin="1509.380005s" clipEnd="1540.150024s"/>
+    </par>
+    <par id="par_123">
+      <text src="06.xml#sent_123"/>
+      <audio src="06.wav" clipBegin="1546.319946s" clipEnd="1550.430054s"/>
+    </par>
+    <par id="par_124">
+      <text src="06.xml#sent_124"/>
+      <audio src="06.wav" clipBegin="1556.020020s" clipEnd="1561.390015s"/>
+    </par>
+    <par id="par_125">
+      <text src="06.xml#sent_125"/>
+      <audio src="06.wav" clipBegin="1562.390015s" clipEnd="1566.359985s"/>
+    </par>
+    <par id="par_126">
+      <text src="06.xml#sent_126"/>
+      <audio src="06.wav" clipBegin="1567.589966s" clipEnd="1568.770020s"/>
+    </par>
+    <par id="par_127">
+      <text src="06.xml#sent_127"/>
+      <audio src="06.wav" clipBegin="1570.219971s" clipEnd="1573.890015s"/>
+    </par>
+    <par id="par_128">
+      <text src="06.xml#sent_128"/>
+      <audio src="06.wav" clipBegin="1574.890015s" clipEnd="1579.239990s"/>
+    </par>
+    <par id="par_129">
+      <text src="06.xml#sent_129"/>
+      <audio src="06.wav" clipBegin="1580.520020s" clipEnd="1592.390015s"/>
+    </par>
+    <par id="par_130">
+      <text src="06.xml#sent_130"/>
+      <audio src="06.wav" clipBegin="1594.079956s" clipEnd="1601.280029s"/>
+    </par>
+    <par id="par_131">
+      <text src="06.xml#sent_131"/>
+      <audio src="06.wav" clipBegin="1603.260010s" clipEnd="1608.829956s"/>
+    </par>
+    <par id="par_132">
+      <text src="06.xml#sent_132"/>
+      <audio src="06.wav" clipBegin="1610.410034s" clipEnd="1614.650024s"/>
+    </par>
+    <par id="par_133">
+      <text src="06.xml#sent_133"/>
+      <audio src="06.wav" clipBegin="1615.560059s" clipEnd="1623.760010s"/>
+    </par>
+    <par id="par_134">
+      <text src="06.xml#sent_134"/>
+      <audio src="06.wav" clipBegin="1625.060059s" clipEnd="1629.280029s"/>
+    </par>
+    <par id="par_135">
+      <text src="06.xml#sent_135"/>
+      <audio src="06.wav" clipBegin="1630.150024s" clipEnd="1632.430054s"/>
+    </par>
+    <par id="par_136">
+      <text src="06.xml#sent_136"/>
+      <audio src="06.wav" clipBegin="1634.069946s" clipEnd="1647.250000s"/>
+    </par>
+    <par id="par_137">
+      <text src="06.xml#sent_137"/>
+      <audio src="06.wav" clipBegin="1648.770020s" clipEnd="1655.119995s"/>
+    </par>
+    <par id="par_138">
+      <text src="06.xml#sent_138"/>
+      <audio src="06.wav" clipBegin="1657.060059s" clipEnd="1668.660034s"/>
+    </par>
+    <par id="par_139">
+      <text src="06.xml#sent_139"/>
+      <audio src="06.wav" clipBegin="1669.709961s" clipEnd="1674.020020s"/>
+    </par>
+    <par id="par_140">
+      <text src="06.xml#sent_140"/>
+      <audio src="06.wav" clipBegin="1674.650024s" clipEnd="1677.979980s"/>
+    </par>
+    <par id="par_141">
+      <text src="06.xml#sent_141"/>
+      <audio src="06.wav" clipBegin="1679.689941s" clipEnd="1685.900024s"/>
+    </par>
+    <par id="par_142">
+      <text src="06.xml#sent_142"/>
+      <audio src="06.wav" clipBegin="1687.030029s" clipEnd="1694.250000s"/>
+    </par>
+    <par id="par_143">
+      <text src="06.xml#sent_143"/>
+      <audio src="06.wav" clipBegin="1695.890015s" clipEnd="1699.420044s"/>
+    </par>
+    <par id="par_144">
+      <text src="06.xml#sent_144"/>
+      <audio src="06.wav" clipBegin="1700.569946s" clipEnd="1706.020020s"/>
+    </par>
+    <par id="par_145">
+      <text src="06.xml#sent_145"/>
+      <audio src="06.wav" clipBegin="1707.140015s" clipEnd="1718.439941s"/>
+    </par>
+    <par id="par_146">
+      <text src="06.xml#sent_146"/>
+      <audio src="06.wav" clipBegin="1721.719971s" clipEnd="1725.579956s"/>
+    </par>
+    <par id="par_147">
+      <text src="06.xml#sent_147"/>
+      <audio src="06.wav" clipBegin="1726.689941s" clipEnd="1730.479980s"/>
+    </par>
+    <par id="par_148">
+      <text src="06.xml#sent_148"/>
+      <audio src="06.wav" clipBegin="1731.540039s" clipEnd="1734.410034s"/>
+    </par>
+    <par id="par_149">
+      <text src="06.xml#sent_149"/>
+      <audio src="06.wav" clipBegin="1736.810059s" clipEnd="1748.410034s"/>
+    </par>
+    <par id="par_150">
+      <text src="06.xml#sent_150"/>
+      <audio src="06.wav" clipBegin="1750.780029s" clipEnd="1762.189941s"/>
+    </par>
+    <par id="par_151">
+      <text src="06.xml#sent_151"/>
+      <audio src="06.wav" clipBegin="1764.560059s" clipEnd="1776.750000s"/>
+    </par>
+    <par id="par_152">
+      <text src="06.xml#sent_152"/>
+      <audio src="06.wav" clipBegin="1778.119995s" clipEnd="1783.369995s"/>
+    </par>
+    <par id="par_153">
+      <text src="06.xml#sent_153"/>
+      <audio src="06.wav" clipBegin="1784.469971s" clipEnd="1790.900024s"/>
+    </par>
+    <par id="par_154">
+      <text src="06.xml#sent_154"/>
+      <audio src="06.wav" clipBegin="1792.439941s" clipEnd="1804.800049s"/>
+    </par>
+    <par id="par_155">
+      <text src="06.xml#sent_155"/>
+      <audio src="06.wav" clipBegin="1806.339966s" clipEnd="1808.790039s"/>
+    </par>
+    <par id="par_156">
+      <text src="06.xml#sent_156"/>
+      <audio src="06.wav" clipBegin="1809.900024s" clipEnd="1825.270020s"/>
+    </par>
+    <par id="par_157">
+      <text src="06.xml#sent_157"/>
+      <audio src="06.wav" clipBegin="1826.849976s" clipEnd="1830.099976s"/>
+    </par>
+    <par id="par_158">
+      <text src="06.xml#sent_158"/>
+      <audio src="06.wav" clipBegin="1830.939941s" clipEnd="1842.979980s"/>
+    </par>
+    <par id="par_159">
+      <text src="06.xml#sent_159"/>
+      <audio src="06.wav" clipBegin="1844.339966s" clipEnd="1846.780029s"/>
+    </par>
+    <par id="par_160">
+      <text src="06.xml#sent_160"/>
+      <audio src="06.wav" clipBegin="1847.560059s" clipEnd="1870.099976s"/>
+    </par>
+    <par id="par_161">
+      <text src="06.xml#sent_161"/>
+      <audio src="06.wav" clipBegin="1871.160034s" clipEnd="1881.099976s"/>
+    </par>
+    <par id="par_162">
+      <text src="06.xml#sent_162"/>
+      <audio src="06.wav" clipBegin="1882.500000s" clipEnd="1888.589966s"/>
+    </par>
+    <par id="par_163">
+      <text src="06.xml#sent_163"/>
+      <audio src="06.wav" clipBegin="1889.979980s" clipEnd="1894.800049s"/>
+    </par>
+    <par id="par_164">
+      <text src="06.xml#sent_164"/>
+      <audio src="06.wav" clipBegin="1896.099976s" clipEnd="1904.689941s"/>
+    </par>
+    <par id="par_165">
+      <text src="06.xml#sent_165"/>
+      <audio src="06.wav" clipBegin="1906.949951s" clipEnd="1914.069946s"/>
+    </par>
+    <par id="par_166">
+      <text src="06.xml#sent_166"/>
+      <audio src="06.wav" clipBegin="1914.979980s" clipEnd="1916.959961s"/>
+    </par>
+    <par id="par_167">
+      <text src="06.xml#sent_167"/>
+      <audio src="06.wav" clipBegin="1918.270020s" clipEnd="1939.910034s"/>
+    </par>
+    <par id="par_168">
+      <text src="06.xml#sent_168"/>
+      <audio src="06.wav" clipBegin="1944.209961s" clipEnd="1952.010010s"/>
+    </par>
+    <par id="par_169">
+      <text src="06.xml#sent_169"/>
+      <audio src="06.wav" clipBegin="1953.280029s" clipEnd="1957.239990s"/>
+    </par>
+    <par id="par_170">
+      <text src="06.xml#sent_170"/>
+      <audio src="06.wav" clipBegin="1958.719971s" clipEnd="1965.239990s"/>
+    </par>
+    <par id="par_171">
+      <text src="06.xml#sent_171"/>
+      <audio src="06.wav" clipBegin="1967.989990s" clipEnd="1978.920044s"/>
+    </par>
+    <par id="par_172">
+      <text src="06.xml#sent_172"/>
+      <audio src="06.wav" clipBegin="1979.810059s" clipEnd="1985.989990s"/>
+    </par>
+    <par id="par_173">
+      <text src="06.xml#sent_173"/>
+      <audio src="06.wav" clipBegin="1987.680054s" clipEnd="2004.020020s"/>
+    </par>
+    <par id="par_174">
+      <text src="06.xml#sent_174"/>
+      <audio src="06.wav" clipBegin="2006.040039s" clipEnd="2015.170044s"/>
+    </par>
+    <par id="par_175">
+      <text src="06.xml#sent_175"/>
+      <audio src="06.wav" clipBegin="2016.569946s" clipEnd="2018.589966s"/>
+    </par>
+  </body>
+</smil>
